@@ -1,0 +1,14 @@
+schema: spec-driven
+
+context: |
+  Tech stack: Wails 3.0, GO 1.26, Svelte
+  Test all pure functions
+  Use mocks to test side-effect functions
+  Domain: AI configuration assets management tool
+
+rules:
+  proposal:
+    - Keep proposals under 500 words
+    - Always include a "Non-goals" section
+  tasks:
+    - Commit always changes after a subgroup of tasks is done
